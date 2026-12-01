@@ -1,10 +1,23 @@
 # KeywordShortcut
 The keyword shortcut microservice for our Group 25 team assignment
 
-!! UPDATED AS OF 11/14/26 !!
+!! IMPORTANT IN ORDER TO RUN !!
+While the microservice is pretty plug and play, an important tidbit that can't be overlooked is the 
+process to which to run it. Sticking it at the top would help with
+clarity, so here it is:
+
+In the terminal in Pycharm or whatever IDE you are using, type these things:
+
+py -m pip install streamlit pandas
+py -m streamlit run main.py
+
+
+
+!! UPDATED AS OF 11/30/26 !!
  - The keyword-search.py file will be removed, as its existence was redundant.
  - Shifted from using Flask to ZeroMQ. It will save the information sent to the
    microservice locally
+ - Added a quick how-to at the top of the README
 
 
    
@@ -17,8 +30,6 @@ Here are the basics of what we currently envision this microservice to do:
    - "add" option
    - "remove" option
 • JSON request "delete"
-
-
 
 
 How to set up the keyword manager microservice (Python for now, more will be included in the future!):
