@@ -9,8 +9,8 @@ clarity, so here it is:
 
 In the terminal in Pycharm or whatever IDE you are using, type these things:
 
-py -m pip install streamlit pandas
-py -m streamlit run main.py
+py -m pip install zmq
+
 
 
 
