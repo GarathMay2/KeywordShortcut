@@ -2,6 +2,7 @@
 The keyword shortcut microservice for our Group 25 team assignment
 
 !! IMPORTANT IN ORDER TO RUN !!
+
 While the microservice is pretty plug and play, an important tidbit that can't be overlooked is the 
 process to which to run it. Sticking it at the top would help with
 clarity, so here it is:
