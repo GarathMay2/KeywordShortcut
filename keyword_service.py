@@ -352,6 +352,22 @@ while True:
         })
 
 
+    #
+    # GET
+    #
+    elif action == "get":
+        item_id = request.get("item_id")
+
+        if not isinstance(item_id, str) or not item_id.strip():
+            socket.send_json({
+                "success": False, "error": "Invalid ticket_id"
+            })
+            continue
+
+        socket.send_json({
+            "success": True, "keywords": keyword_storage.get(item_id, [])
+        })
+
     # if the request includes actions not present in the microservice, this
     # displays
     else:
