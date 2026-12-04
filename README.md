@@ -19,6 +19,7 @@ py -m pip install zmq
  - Shifted from using Flask to ZeroMQ. It will save the information sent to the
    microservice locally
  - Added a quick how-to at the top of the README
+ - Added get() 
 
 
    
