@@ -5,6 +5,8 @@ socket = context.socket(zmq.REQ)
 
 socket.connect("tcp://127.0.0.1:5555")
 
+# REMOVE THE QUOTES BOTH BEFORE AND AFTER A SINGLE REQUEST TO TEST IT,
+# REPLACE THE QUOTES AFTERWARDS
 
 # ADD TICKET TEST
 """
