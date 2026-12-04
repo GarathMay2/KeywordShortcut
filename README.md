@@ -3,15 +3,16 @@ The keyword shortcut microservice for our Group 25 team assignment
 
 !! IMPORTANT IN ORDER TO RUN !!
 
-While the microservice is pretty plug and play, an important tidbit that can't be overlooked is the 
-process to which to run it. Sticking it at the top would help with
-clarity, so here it is:
+When you are adding the microservice to your main program, the port number will need to change if there
+are more than one ZeroMQ processes running at a time.
+For instance:
 
-In the terminal in Pycharm or whatever IDE you are using, type these things:
+KEYWORD_ENDPOINT = "tcp://127.0.0.1:5555"
+TASK_ENDPOINT = "tcp://127.0.0.1:5556"  <- the second microservice will have an incremented port number
 
-py -m pip install zmq
+Likewise, the port number in the microservice will also need to match this. 
 
-
+Make sure to run a couple of the tests from the test program to get how it works.
 
 
 !! UPDATED AS OF 11/30/26 !!
@@ -81,6 +82,11 @@ Basics of each function of the microservice:
 • request = {
               "action": "delete"
               "item_id": "item's key"
+  }
+
+- request = {
+        "action": "get"
+        "item_id": item_id
   }
 
 
